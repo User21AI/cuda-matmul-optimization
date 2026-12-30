@@ -1,5 +1,5 @@
 CUDA SGEMM from scratch
-Step-by-step optimization of single-precision matrix multiplication (`C = A * B`, row-major, FP32) in CUDA, from a naive kernel to a register-blocked, vectorized one. Stage 5 measured 76.8% (1024), 102.7% (2048) and 96.9% (4096) of cuBLAS on a Colab T4.
+Step-by-step optimization of single-precision matrix multiplication (`C = A \* B`, row-major, FP32) in CUDA, from a naive kernel to a register-blocked, vectorized one. Stage 5 measured 76.8% (1024), 102.7% (2048) and 96.9% (4096) of cuBLAS on a Colab T4.
 Hardware: Google Colab, GPU: T4
 Timing method (Stages 4 and 5): 5 warm-up launches, then the median of 20 launches (`cudaEvent`), FP32, GFLOPS = 2n³ / time. Each size was run 3 times; the middle run is reported. Stages 1-3 have not yet been re-timed this way.
 Results
